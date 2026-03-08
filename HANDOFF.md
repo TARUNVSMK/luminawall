@@ -4,6 +4,7 @@
 
 - Project name: `LuminaWall`
 - Release: `v1.0.0`
+- Repository: `https://github.com/TARUNVSMK/luminawall`
 - Live site: `https://luminawall-vtarunvsmk.netlify.app`
 - Production deploy model: static wallpaper library on Netlify with local auth/favorites fallback
 

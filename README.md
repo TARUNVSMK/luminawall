@@ -4,6 +4,7 @@ LuminaWall is a full-stack wallpaper application with a React/Vite frontend, an 
 
 ## Live
 
+- Repository: `https://github.com/TARUNVSMK/luminawall`
 - Production: `https://luminawall-vtarunvsmk.netlify.app`
 - Current release: `v1.0.0`
 
