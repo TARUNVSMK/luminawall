@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment files
+.env
+*/.env
+backend/.env
+frontend/.env
+
+# Build outputs
+frontend/dist/
+frontend/build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Local Netlify folder
+.netlify
+
+# Local Codex artifacts
+.codex-run/
+
+# Stray extracted folders
+{backend/
+backend/{controllers,models,routes,middleware,config,scripts}/
